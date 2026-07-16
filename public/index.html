@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Douyin Downloader - Không Watermark</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="background-decor">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+  </div>
+
+  <main class="app-container">
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo-icon">⬇️</span>
+        <h1>Douyin<span>Downloader</span></h1>
+      </div>
+      <p class="subtitle">Tải video Douyin không watermark • Không cần đăng nhập</p>
+    </header>
+
+    <section class="input-card card">
+      <div class="input-group">
+        <input type="text" id="url-input" placeholder="Dán liên kết hoặc chuỗi chia sẻ Douyin tại đây..." autocomplete="off">
+        <button id="download-btn">
+          <span class="btn-text">Phân Tích</span>
+          <div class="spinner" id="btn-spinner"></div>
+        </button>
+      </div>
+      <p class="input-hint">Hỗ trợ các link dạng v.douyin.com/... và chuỗi chia sẻ chứa chữ tiếng Trung.</p>
+    </section>
+
+    <!-- Thẻ kết quả phân tích thông tin video -->
+    <section class="result-card card" id="result-card">
+      <div class="video-info">
+        <div class="video-thumbnail-container">
+          <img id="video-avatar" src="" alt="Avatar Tác giả">
+        </div>
+        <div class="video-details">
+          <h3 id="video-author">Tên tác giả</h3>
+          <p id="video-title">Tiêu đề video chi tiết sẽ hiển thị tại đây...</p>
+          
+          <div class="stats-row">
+            <div class="stat-item"><span class="icon">❤️</span> <span id="stat-likes">0</span></div>
+            <div class="stat-item"><span class="icon">💬</span> <span id="stat-comments">0</span></div>
+            <div class="stat-item"><span class="icon">🔗</span> <span id="stat-shares">0</span></div>
+            <div class="stat-item"><span class="icon">⭐️</span> <span id="stat-collects">0</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="download-section">
+        <button id="start-download-btn" class="action-btn">
+          <span>🚀 Bắt đầu tải video không logo</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Thẻ hiển thị tiến trình tải xuống -->
+    <section class="progress-card card" id="progress-card">
+      <div class="progress-header">
+        <span class="progress-status" id="progress-status">Đang chuẩn bị tải...</span>
+        <span class="progress-percent" id="progress-percent">0%</span>
+      </div>
+      <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="progress-bar-fill"></div>
+      </div>
+      <div class="progress-meta">
+        <span id="progress-downloaded">0.00 MB</span>
+        <span id="progress-total">0.00 MB</span>
+      </div>
+    </section>
+
+    <!-- Thẻ thông báo thành công hoặc lỗi -->
+    <div class="alert-box" id="alert-box">
+      <span class="alert-icon" id="alert-icon">⚠️</span>
+      <p class="alert-message" id="alert-message">Thông báo lỗi hoặc thành công.</p>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <p>Bản quyền © 2026 Antigravity. Zero-Dependency & Siêu Nhẹ.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

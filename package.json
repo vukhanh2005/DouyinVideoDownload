@@ -1,0 +1,31 @@
+{
+  "name": "douyin-downloader",
+  "version": "1.0.0",
+  "description": "Công cụ tải video Douyin không logo, không cần login, zero-dependency",
+  "main": "server.js",
+  "bin": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "cli": "node index.js",
+    "build:exe": "npx pkg . --targets node18-win-x64 --out-path dist"
+  },
+  "pkg": {
+    "assets": [
+      "public/**/*",
+      "src/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ]
+  },
+  "keywords": [
+    "douyin",
+    "downloader",
+    "no-watermark"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
